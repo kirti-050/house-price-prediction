@@ -6,7 +6,7 @@ A Machine Learning web application that predicts residential house prices based 
 
 ## 🌐 Live Demo
 
-[https://your-streamlit-app-url.streamlit.app](https://house-price-prediction-app-using-machine-learning.streamlit.app/)
+[Live House Price Prediction App](https://house-price-prediction-app-using-machine-learning.streamlit.app/)
 
 ---
 
