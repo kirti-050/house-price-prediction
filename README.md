@@ -133,8 +133,7 @@ House-Price-Prediction/
 │   └── app_preview_2.png
 │
 ├── requirements.txt
-├── .gitignore
-└── README.md
+└── .gitignore
 ```
 
 ---
