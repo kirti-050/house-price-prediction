@@ -4,6 +4,12 @@ A Machine Learning web application that predicts residential house prices based 
 
 ---
 
+## 🌐 Live Demo
+
+[https://your-streamlit-app-url.streamlit.app](https://house-price-prediction-app-using-machine-learning.streamlit.app/)
+
+---
+
 ## 📌 Project Overview
 
 The objective of this project is to estimate the selling price of a house using Machine Learning. Users can enter property details through an interactive web interface and receive price predictions from two different regression models.
