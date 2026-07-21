@@ -163,8 +163,8 @@ streamlit run app/app.py
 
 ## 💻 Application Preview
 
-![App Preview](screenshots/app_preview_1.png)
-![App Preview](screenshots/app_preview_2.png)
+![App Preview](House_Price_Prediction_Using_Machine_Learning/screenshots/app_preview_1.png)
+![App Preview](House_Price_Prediction_Using_Machine_Learning/screenshots/app_preview_2.png)
 
 The application allows users to:
 
